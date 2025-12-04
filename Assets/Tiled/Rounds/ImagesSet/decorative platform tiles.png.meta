@@ -1,0 +1,899 @@
+fileFormatVersion: 2
+guid: 29a3624b2c952534cbbfc507ff20c0e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4051910816486116746
+    second: decorative platform tiles_0
+  - first:
+      213: -2525474616958129370
+    second: decorative platform tiles_1
+  - first:
+      213: -8527271271752783835
+    second: decorative platform tiles_2
+  - first:
+      213: -8280973834906941210
+    second: decorative platform tiles_3
+  - first:
+      213: -3673917867366605115
+    second: decorative platform tiles_4
+  - first:
+      213: -2179583418451360245
+    second: decorative platform tiles_5
+  - first:
+      213: 6904084050626611689
+    second: decorative platform tiles_6
+  - first:
+      213: -5466597619547947714
+    second: decorative platform tiles_7
+  - first:
+      213: -4389054349782247843
+    second: decorative platform tiles_8
+  - first:
+      213: -1296099007152548361
+    second: decorative platform tiles_9
+  - first:
+      213: -2795440833011509373
+    second: decorative platform tiles_10
+  - first:
+      213: 62482218289933938
+    second: decorative platform tiles_11
+  - first:
+      213: -3177932635488687074
+    second: decorative platform tiles_12
+  - first:
+      213: 1869763469288408687
+    second: decorative platform tiles_13
+  - first:
+      213: -3514628448123827323
+    second: decorative platform tiles_14
+  - first:
+      213: -5142608415691621851
+    second: decorative platform tiles_15
+  - first:
+      213: 5965255943211169572
+    second: decorative platform tiles_16
+  - first:
+      213: 1810491546066975901
+    second: decorative platform tiles_17
+  - first:
+      213: -6616166947669634928
+    second: decorative platform tiles_18
+  - first:
+      213: 1196040080037601607
+    second: decorative platform tiles_19
+  - first:
+      213: 6088059963782931469
+    second: decorative platform tiles_20
+  - first:
+      213: 7618503301661047038
+    second: decorative platform tiles_21
+  - first:
+      213: 3243765549536062125
+    second: decorative platform tiles_22
+  - first:
+      213: -5190006376119770283
+    second: decorative platform tiles_23
+  - first:
+      213: -3097660439476569933
+    second: decorative platform tiles_24
+  - first:
+      213: -8123882668254630749
+    second: decorative platform tiles_25
+  - first:
+      213: 25901774202573485
+    second: decorative platform tiles_26
+  - first:
+      213: -3749956333264382156
+    second: decorative platform tiles_27
+  - first:
+      213: 1092027751320743331
+    second: decorative platform tiles_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: decorative platform tiles_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 57
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67238c19498b4c7c0800000000000000
+      internalID: -4051910816486116746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 95
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -19, y: -1.5}
+        - {x: -22, y: -1.5}
+        - {x: -22, y: -7.5}
+        - {x: -10, y: -7.5}
+        - {x: -10, y: -1.5}
+        - {x: -13, y: -1.5}
+        - {x: -13, y: 4.5}
+        - {x: -19, y: 4.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62be1f66736b3fcd0800000000000000
+      internalID: -2525474616958129370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_2
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 127
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52828cf25fb09a980800000000000000
+      internalID: -8527271271752783835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_3
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 111
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e84110fb22141d80800000000000000
+      internalID: -8280973834906941210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_4
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 111
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce17a53a2f930dc0800000000000000
+      internalID: -3673917867366605115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_5
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 95
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0600e8cd6090c1e0800000000000000
+      internalID: -2179583418451360245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_6
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 95
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e90a095ddb30df50800000000000000
+      internalID: 6904084050626611689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_7
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 79
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3d39d4ad6eb224b0800000000000000
+      internalID: -5466597619547947714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_8
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 79
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d569855b252f613c0800000000000000
+      internalID: -4389054349782247843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_9
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 79
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f59fece1d4530ee0800000000000000
+      internalID: -1296099007152548361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_10
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 79
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3871abd8f599439d0800000000000000
+      internalID: -2795440833011509373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_11
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 79
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27e23f91f3bfdd000800000000000000
+      internalID: 62482218289933938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 63
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: 5, y: -3}
+        - {x: 4, y: -3}
+        - {x: 4, y: -1}
+        - {x: 3, y: -1}
+        - {x: 3, y: 1}
+        - {x: 2, y: 1}
+        - {x: 2, y: 3}
+        - {x: 1, y: 3}
+        - {x: 1, y: 5}
+        - {x: -1, y: 5}
+        - {x: -1, y: 3}
+        - {x: -2, y: 3}
+        - {x: -2, y: 1}
+        - {x: -3, y: 1}
+        - {x: -3, y: -1}
+        - {x: -4, y: -1}
+        - {x: -4, y: -3}
+        - {x: -5, y: -3}
+        - {x: -5, y: -5}
+        - {x: 5, y: -5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1c639dfa17b5e3d0800000000000000
+      internalID: -3177932635488687074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_13
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6600f808fbb2f910800000000000000
+      internalID: 1869763469288408687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_14
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 63
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58bc8183c08893fc0800000000000000
+      internalID: -3514628448123827323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_15
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 63
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52a34c384e8c1a8b0800000000000000
+      internalID: -5142608415691621851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_16
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427b361dca8d8c250800000000000000
+      internalID: 5965255943211169572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_17
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 63
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c7b200878202910800000000000000
+      internalID: 1810491546066975901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_18
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 63
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 090987d0737ae24a0800000000000000
+      internalID: -6616166947669634928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_19
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 63
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74165cbad10399010800000000000000
+      internalID: 1196040080037601607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 47
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d042f88f7422d7450800000000000000
+      internalID: 6088059963782931469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_21
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 47
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef8b5a7636c5ab960800000000000000
+      internalID: 7618503301661047038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_22
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daa2fb2c49b240d20800000000000000
+      internalID: 3243765549536062125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_23
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 47
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5536e51e2b469f7b0800000000000000
+      internalID: -5190006376119770283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_24
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 31
+        width: 65
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b8f73e0e36e205d0800000000000000
+      internalID: -3097660439476569933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 128
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aceab161cb224f80800000000000000
+      internalID: -8123882668254630749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_26
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 31
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da29562c6850c5000800000000000000
+      internalID: 25901774202573485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_27
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 31
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 437dc80459a75fbc0800000000000000
+      internalID: -3749956333264382156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decorative platform tiles_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 65
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ad675a3479a72f00800000000000000
+      internalID: 1092027751320743331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1c80706e4bcda8f4cac5c80d85b6f5ed
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      decorative platform tiles_0: -4051910816486116746
+      decorative platform tiles_1: -2525474616958129370
+      decorative platform tiles_10: -2795440833011509373
+      decorative platform tiles_11: 62482218289933938
+      decorative platform tiles_12: -3177932635488687074
+      decorative platform tiles_13: 1869763469288408687
+      decorative platform tiles_14: -3514628448123827323
+      decorative platform tiles_15: -5142608415691621851
+      decorative platform tiles_16: 5965255943211169572
+      decorative platform tiles_17: 1810491546066975901
+      decorative platform tiles_18: -6616166947669634928
+      decorative platform tiles_19: 1196040080037601607
+      decorative platform tiles_2: -8527271271752783835
+      decorative platform tiles_20: 6088059963782931469
+      decorative platform tiles_21: 7618503301661047038
+      decorative platform tiles_22: 3243765549536062125
+      decorative platform tiles_23: -5190006376119770283
+      decorative platform tiles_24: -3097660439476569933
+      decorative platform tiles_25: -8123882668254630749
+      decorative platform tiles_26: 25901774202573485
+      decorative platform tiles_27: -3749956333264382156
+      decorative platform tiles_28: 1092027751320743331
+      decorative platform tiles_3: -8280973834906941210
+      decorative platform tiles_4: -3673917867366605115
+      decorative platform tiles_5: -2179583418451360245
+      decorative platform tiles_6: 6904084050626611689
+      decorative platform tiles_7: -5466597619547947714
+      decorative platform tiles_8: -4389054349782247843
+      decorative platform tiles_9: -1296099007152548361
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
