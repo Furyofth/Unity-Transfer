@@ -15,13 +15,13 @@ MonoBehaviour:
   m_EditorHideFlags: 1
   m_Script:
     fileID: 11500000
-    guid: d608e7011b1e48c89d5e30e5cf34a0a0
+    guid: 29e96fd69ac34e0fb57bd0fdff779881
     type: 3
   m_Name: tile_5
   m_EditorClassIdentifier: ''
   m_Sprite:
     fileID: 21300010
-    guid: 499542b9293f445aaf078e5946d4976b
+    guid: 17d0051f73d64c3dbb6d19e462f83afa
     type: 3
   m_Color:
     r: 1
